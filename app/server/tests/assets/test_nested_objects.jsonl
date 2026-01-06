@@ -1,0 +1,3 @@
+{"id": 1, "name": "John Doe", "address": {"city": "New York", "state": "NY", "zip": "10001"}}
+{"id": 2, "name": "Jane Smith", "address": {"city": "Los Angeles", "state": "CA", "zip": "90001"}}
+{"id": 3, "name": "Bob Johnson", "address": {"city": "Chicago", "state": "IL", "zip": "60601"}}

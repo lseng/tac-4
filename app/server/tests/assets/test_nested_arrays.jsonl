@@ -1,0 +1,3 @@
+{"id": 1, "name": "John Doe", "tags": ["python", "javascript", "sql"], "scores": [85, 90, 95]}
+{"id": 2, "name": "Jane Smith", "tags": ["java", "c++"], "scores": [88, 92]}
+{"id": 3, "name": "Bob Johnson", "tags": ["ruby", "go", "rust", "kotlin"], "scores": [75, 80, 85, 90]}

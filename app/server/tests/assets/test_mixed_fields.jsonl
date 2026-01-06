@@ -1,0 +1,4 @@
+{"id": 1, "name": "John Doe", "email": "john@example.com"}
+{"id": 2, "name": "Jane Smith", "phone": "555-0100"}
+{"id": 3, "age": 35, "city": "Chicago"}
+{"id": 4, "name": "Alice Brown", "email": "alice@example.com", "age": 28, "city": "Boston"}
